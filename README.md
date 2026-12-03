@@ -1,34 +1,36 @@
 # 02180 - Introduction to Artificial Intelligence
 
-Welcome to my repository for the DTU course **02180 - Introduction to Artificial Intelligence**. This repository contains projects completed as part of the course.
+Group projects from the DTU course **02180 - Introduction to Artificial Intelligence**, written in Python. This repository is my fork of our group's repository, and each assignment lives in its own branch.
 
 ---
 
-## Branches
+## 1. Kalaha game AI
 
-This repository is organized into two primary branches, each corresponding to a different home assignment.
-
-### 1. Board Game Assignment
-- **Branch:** [`board_game`](https://github.com/busterbn/02180-Introduction-to-Artificial-Intelligence/tree/board_game)
-- **Description:**  
-    Implementation of the game **Kalaha** using a Terminal User Interface (TUI) and then creating an AI opponent to play against. The AI still remains unbeaten to this day.
+- **Branch:** [`board_game`](https://github.com/nil172001/02180-Introduction-to-Artificial-Intelligence/tree/board_game)
+- **Description:** the board game **Kalaha** with a terminal user interface (TUI) and an AI opponent that uses **minimax with alpha-beta pruning** to choose its moves. The AI remains unbeaten to this day.
+- **Run it with Docker:** the branch includes a `dockerfile` and a `justfile` with the commands to build and start the game.
 - **Content:**
     ```
-    ├── LICENSE         → Contains the legal licensing information for the project.
-    ├── README.md       → Provides an overview and instructions for the repository.
-    ├── dockerfile      → Defines the instructions to build the Docker image.
-    ├── justfile        → Contains task definitions for the Just command runner.
-    └── src             → Directory holding the source code:
-        ├── alphabeta.py → Implements the alpha-beta pruning algorithm for decision making.
-        ├── kalah.py     → Contains the core logic and rules for the Kalah game.
-        ├── main.py      → Serves as the main entry point of the application.
-        └── min_max.py   → Implements the minimax algorithm for game strategy.
+    ├── LICENSE         → Licence for the project.
+    ├── README.md       → Overview and instructions.
+    ├── dockerfile      → Instructions to build the Docker image.
+    ├── justfile        → Task definitions for the Just command runner.
+    └── src             → Source code:
+        ├── alphabeta.py → Alpha-beta pruning algorithm.
+        ├── kalah.py     → Core logic and rules of the game.
+        ├── main.py      → Entry point of the application.
+        └── min_max.py   → Minimax algorithm.
     ```
-### 2. Belief Revision Assignment
-- **Branch:** [`belief_revision`](https://github.com/busterbn/02180-Introduction-to-Artificial-Intelligence/tree/belief_revision)
-- **Description:**  
-    Design and implementation of a belief revision engine that updates an agent's beliefs based on a given propositional formula.
+
+## 2. Belief revision engine
+
+- **Branch:** [`belief_revision`](https://github.com/nil172001/02180-Introduction-to-Artificial-Intelligence/tree/belief_revision)
+- **Description:** a belief revision engine in which an agent updates its belief base when it receives a new propositional-logic formula.
 
 ---
 
-Feel free to explore the projects and reuse my code!
+## Topics covered
+
+Adversarial search (minimax, alpha-beta pruning), propositional logic and belief revision.
+
+Feel free to explore the projects and reuse the code.
